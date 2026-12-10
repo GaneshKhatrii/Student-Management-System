@@ -7,5 +7,9 @@ import { Component } from '@angular/core';
   styleUrl: './student.scss',
 })
 export class Student {
-  studentName = 'Suresh';
+  studentName: string = 'Ganesh';
+  studentAge: number = 29;
+  studentCourse: string = 'Javascript';
+  firstName: string = 'Suresh';
+  lastName: string = 'Kumar';
 }
